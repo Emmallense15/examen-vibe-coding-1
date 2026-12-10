@@ -12,15 +12,13 @@ Le site actuel (`index.html`) a été fait il y a dix ans par un bénévole. L'a
 
 ## Votre mission
 
-Refaire la page d'accueil pour **une** des trois personnes ci-dessous (vous choisissez) :
+Refaire la page d'accueil pour **Inès** :
 
-| | Qui | Sa situation | Ce qu'il ou elle veut savoir |
-| --- | --- | --- | --- |
-| **Inès** | 20 ans, étudiante | Son vélo d'occasion déraille. Petit budget. Elle regarde sur son téléphone, entre deux cours. | Est-ce ouvert ce soir ? Combien ça coûte ? |
-| **Gérard** | 67 ans, retraité | N'a pas fait de vélo depuis trente ans. Un peu inquiet. Lit mal les petits caractères. | Peut-il acheter un vélo pas cher et être accompagné pour s'y remettre ? |
-| **Samir** | 34 ans, cuisinier | Bricoleur, a du temps le jeudi soir. Veut se rendre utile. | Comment devenir bénévole, et quand venir la première fois ? |
+> **Inès, 20 ans**, étudiante en première année, vient d'arriver à Nantes. Elle a acheté un vélo d'occasion 40 € qui déraille déjà. Petit budget. Elle n'y connaît rien en mécanique et les ateliers l'intimident un peu. Elle regarde le site **sur son téléphone, entre deux cours**.
+>
+> Ce qu'elle veut savoir : **est-ce ouvert ce soir ? combien ça coûte ? faut-il savoir réparer ? où est-ce ?**
 
-**C'est réussi si**, sur son téléphone, la personne choisie trouve en moins de 10 secondes l'information qui la concerne, et sait quoi faire ensuite.
+**C'est réussi si**, sur son téléphone, Inès trouve en moins de 10 secondes ce qui la concerne, et sait quoi faire ensuite.
 
 ## Les contraintes
 

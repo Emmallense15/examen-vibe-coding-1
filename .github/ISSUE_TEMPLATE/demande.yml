@@ -3,22 +3,11 @@ description: Décrire une évolution du site, pour qu'on puisse la réaliser pui
 title: "Accueil : "
 labels: ["enhancement"]
 body:
-  - type: dropdown
-    id: pour-qui
-    attributes:
-      label: Pour qui
-      description: La personne du brief pour qui on fait cette évolution.
-      options:
-        - Inès
-        - Gérard
-        - Samir
-    validations:
-      required: true
   - type: textarea
     id: probleme
     attributes:
       label: Le problème aujourd'hui
-      description: Ce qui gêne cette personne sur la page actuelle, en deux ou trois phrases.
+      description: Ce qui gêne Inès sur la page actuelle, en deux ou trois phrases.
     validations:
       required: true
   - type: textarea

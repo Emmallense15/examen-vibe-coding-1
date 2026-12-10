@@ -2,9 +2,9 @@
 
 > Remplacez chaque « À compléter » par vos choix. Copilot s'en sert : plus c'est précis, plus le résultat vous ressemblera.
 
-## Pour qui
-- La personne choisie (Inès, Gérard ou Samir) : À compléter
+## Pour Inès
 - Ce qu'elle doit trouver en premier : À compléter
+- Ce qu'elle doit pouvoir faire ensuite : À compléter
 
 ## Couleurs
 - Texte : À compléter (code hexadécimal, par exemple #1A1A1A)

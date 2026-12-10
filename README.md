@@ -4,15 +4,13 @@
 
 **Mon site en ligne** : [l'adresse de votre site GitHub Pages]
 
-**La personne que j'ai choisie** : [Inès, Gérard ou Samir]
-
 ---
 
 Examen du cours **Vibe coding et collaboration** (UX UI 2e année · L'École de design Nantes Atlantique · Media Design lab).
 
 | Fichier | Rôle |
 | --- | --- |
-| `BRIEF.md` | La demande du client : à lire en premier |
+| `BRIEF.md` | La demande du client et la personne visée (Inès) : à lire en premier |
 | `contenu.md` | Tous les textes du client : la référence |
 | `DESIGN.md` | Votre charte : à compléter vous-même |
 | `AGENTS.md` | Les règles que Copilot suit dans ce projet |
