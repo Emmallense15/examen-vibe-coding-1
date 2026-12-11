@@ -9,6 +9,8 @@ permissions:
   contents: write
 jobs:
   proposer:
+    # Jamais dans le modèle du lab : seulement dans les dépôts des étudiants.
+    if: github.repository != 'MediaDesignLab-EDNA/examen-vibe-coding'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
