@@ -3,9 +3,9 @@
 > Remplacez chaque « À compléter » par vos choix. Copilot lit ce fichier (via AGENTS.md) : plus il est précis, plus le résultat vous ressemblera.
 
 ## Pour qui
-- La personne choisie (Inès, Gérard ou Samir) : À compléter
-- Ce qu'elle doit trouver en premier : À compléter
-- Ce qu'elle doit pouvoir faire ensuite : À compléter
+- La personne choisie (Inès, Gérard ou Samir) : Inès
+- Ce qu'elle doit trouver en premier : localisation 
+- Ce qu'elle doit pouvoir faire ensuite : 
 
 ## Couleurs
 - Texte : À compléter (code hexadécimal, par exemple #1A1A1A)
