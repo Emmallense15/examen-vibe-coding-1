@@ -19,6 +19,7 @@
 - Tutoiement ou vouvoiement, style des phrases : vouvoiement et phrase simple
 
 ## Ordre de la page d'accueil
-1. À compléter
-2. À compléter
-3. À compléter
+1. Infos
+2. Vélos d'occasion
+3. Devenir bénévole
+   
